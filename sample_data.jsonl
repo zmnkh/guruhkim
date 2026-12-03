@@ -1,0 +1,3 @@
+{"query": "q1", "relevant": ["d1", "d3"], "retrieved": ["d3", "d7", "d1", "d9", "d2"]}
+{"query": "q2", "relevant": ["d5"], "retrieved": ["d2", "d4", "d8", "d5", "d6"]}
+{"query": "q3", "relevant": ["d10", "d11"], "retrieved": ["d1", "d2", "d3", "d4", "d5"]}
